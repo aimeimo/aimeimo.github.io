@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="AI魅魔官方地址发布页，提供主站及备用访问入口。">
+  <title>AI魅魔官方地址发布页</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fff;
+      --card: #fff;
+      --ink: #16233a;
+      --muted: #617086;
+      --border: #e1e6ee;
+      --accent: #3459db;
+      --accent2: #203eaa;
+      --good: #3459db;
+      --goodbg: #edf2ff;
+      --soft: #edf1f9;
+      --shadow: 0 12px 36px #22334b09
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 14px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      -webkit-font-smoothing: antialiased
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer
+    }
+
+    button:disabled {
+      cursor: default;
+      opacity: .6
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #7f9cff;
+      outline-offset: 3px
+    }
+
+    svg {
+      width: 20px;
+      height: 20px;
+      flex: none;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .wrap {
+      max-width: 684px;
+      margin: auto;
+      padding: max(28px, env(safe-area-inset-top)) 20px max(28px, env(safe-area-inset-bottom))
+    }
+
+    .top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 38px
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 19px;
+      letter-spacing: .12em;
+      overflow-wrap: anywhere
+    }
+
+    .mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: #2547c5;
+      color: white;
+      box-shadow: 0 4px 12px #2547c533
+    }
+
+    .mark svg {
+      width: 24px;
+      height: 24px
+    }
+
+    .label {
+      justify-self: end;
+      text-align: right;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      color: var(--muted);
+      white-space: nowrap
+    }
+
+    .heading {
+      margin-bottom: 23px;
+      text-align: center
+    }
+
+    .top h1 {
+      margin: 0;
+      text-align: center;
+      font-size: clamp(19px, 4vw, 25px);
+      line-height: 1.3;
+      font-weight: 750;
+      letter-spacing: -.02em;
+      overflow-wrap: anywhere
+    }
+
+    .heading p {
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(16px, 4vw, 20px);
+      line-height: 1.5;
+      font-weight: 650
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    .hero {
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 23px 25px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow)
+    }
+
+    .hero>* {
+      position: relative;
+      z-index: 1
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 650
+    }
+
+    .hero-status {
+      display: flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    .dot {
+      height: 8px;
+      width: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      flex: none
+    }
+
+    .hero .dot {
+      color: var(--accent)
+    }
+
+    .hero-main {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 20px 0 4px
+    }
+
+    .hero-host {
+      font-size: clamp(21px, 4.5vw, 28px);
+      font-weight: 750;
+      line-height: 1.15;
+      overflow-wrap: anywhere
+    }
+
+    .hero-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 9px 0 20px;
+      min-height: 19px
+    }
+
+    .hero a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 11px;
+      min-height: 46px;
+      padding: 10px 14px;
+      font-weight: 750;
+      font-size: 15px;
+      transition: background .15s
+    }
+
+    .hero a:hover {
+      background: var(--accent2)
+    }
+
+    .hero a[aria-disabled=true] {
+      opacity: .65;
+      pointer-events: none
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      box-shadow: var(--shadow);
+      margin-top: 17px;
+      padding: 17px 19px
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 11px
+    }
+
+    h2 {
+      font-size: 15px;
+      letter-spacing: -.02em;
+      margin: 0;
+      font-weight: 750
+    }
+
+    .panel-sub {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px
+    }
+
+    .line {
+      display: flex;
+      gap: 11px;
+      align-items: center;
+      padding: 12px 10px;
+      min-height: 64px;
+      border: 1px solid transparent;
+      border-radius: 11px
+    }
+
+    .line+.line {
+      margin-top: 4px
+    }
+
+    .line:hover {
+      background: var(--soft)
+    }
+
+    .line.best {
+      background: var(--goodbg);
+      border-color: color-mix(in srgb, var(--good) 18%, transparent)
+    }
+
+    .rank {
+      width: 29px;
+      height: 29px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      background: var(--soft);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 750;
+      flex: none
+    }
+
+    .best .rank {
+      background: var(--good);
+      color: var(--card)
+    }
+
+    .line-text {
+      flex: 1;
+      min-width: 0
+    }
+
+    .line-name {
+      font-weight: 700;
+      font-size: 13px;
+      overflow-wrap: anywhere
+    }
+
+    .line-host {
+      font-size: 12px;
+      color: var(--muted);
+      overflow-wrap: anywhere
+    }
+
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      font-size: 12px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted)
+    }
+
+    .status.good {
+      color: var(--good)
+    }
+
+    .line>svg {
+      width: 15px;
+      height: 15px;
+      color: var(--muted)
+    }
+
+    .utilities {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px
+    }
+
+    .utility {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 12px;
+      text-align: left;
+      min-width: 0;
+      min-height: 66px
+    }
+
+    .utility:hover {
+      background: var(--soft)
+    }
+
+    .utility .uicon {
+      display: grid;
+      place-items: center;
+      width: 33px;
+      height: 33px;
+      border-radius: 8px;
+      background: var(--soft);
+      color: var(--accent);
+      flex: none
+    }
+
+    .utility .uicon svg {
+      width: 18px;
+      height: 18px
+    }
+
+    .utility .utext {
+      min-width: 0
+    }
+
+    .utility strong {
+      display: block;
+      font-size: 12px
+    }
+
+    .utility small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      overflow-wrap: anywhere
+    }
+
+    .note {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 15px 3px;
+      color: var(--muted);
+      font-size: 12px
+    }
+
+    .note svg {
+      width: 16px;
+      height: 16px;
+      margin-top: 2px
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-top: 1px solid var(--border);
+      padding: 13px 0 0;
+      font-size: 11px;
+      color: var(--muted)
+    }
+
+    .toast {
+      position: fixed;
+      bottom: max(22px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      max-width: 90vw;
+      background: var(--ink);
+      color: var(--card);
+      padding: 11px 17px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      z-index: 5;
+      font-size: 13px;
+      text-align: center;
+      overflow-wrap: anywhere
+    }
+
+    .empty {
+      padding: 14px;
+      color: var(--muted)
+    }
+
+    @media(max-width:540px) {
+      .top {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        row-gap: 18px;
+        margin-bottom: 24px
+      }
+
+      .top .brand {
+        grid-column: 1;
+        grid-row: 1
+      }
+
+      .top .label {
+        grid-column: 2;
+        grid-row: 1
+      }
+
+      .top h1 {
+        grid-column: 1/-1;
+        grid-row: 2
+      }
+    }
+
+    @media(max-width:430px) {
+      .wrap {
+        padding-inline: 14px
+      }
+
+      .top {
+        margin-bottom: 28px
+      }
+
+      .hero {
+        padding: 20px
+      }
+
+      .panel {
+        padding: 14px 11px
+      }
+
+      .panel-header {
+        padding: 0 4px
+      }
+
+      .line {
+        gap: 8px;
+        padding: 10px 5px
+      }
+
+      .rank {
+        width: 24px;
+        height: 26px
+      }
+
+      .line>svg {
+        display: none
+      }
+
+      .utilities {
+        grid-template-columns: 1fr
+      }
+
+      .label {
+        font-size: 10px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24">
+            <path d="M3 12h5l3-7 4 14 3-7h3" />
+          </svg></span><span id="brand">AI魅魔</span></div>
+      <h1 id="title">AI魅魔官方地址发布页</h1>
+    </header>
+    <section class="heading">
+      <p id="description">收藏本页，随时找到最新可用入口。</p>
+    </section>
+    <section class="hero" aria-label="默认入口">
+      <div class="hero-top"><span class="hero-status" id="heroStatus"><span class="dot"></span><span
+            id="heroLabel">默认线路</span></span></div>
+      <div class="hero-main">
+        <div class="hero-host" id="heroHost">baidu.com</div>
+      </div>
+      <p class="hero-meta" id="heroMeta"></p><a id="heroLink" href="https://www.baidu.com/"
+        target="_blank" rel="noopener noreferrer">立即访问<svg viewBox="0 0 24 24">
+          <path d="M5 12h14m-6-6 6 6-6 6" />
+        </svg></a>
+    </section>
+    <section class="panel" aria-labelledby="linesTitle">
+      <div class="panel-header">
+        <div>
+          <h2 id="linesTitle">全部访问线路</h2>
+          <div id="summary" class="panel-sub">共 3 条线路</div>
+        </div>
+      </div>
+      <div id="lines"></div>
+    </section>
+    <section class="panel" aria-labelledby="saveTitle">
+      <div class="panel-header">
+        <div>
+          <h2 id="saveTitle">保存与备用入口</h2>
+          <div class="panel-sub">建议收藏本页，主站地址变化后仍可回来查询。</div>
+        </div>
+      </div>
+      <div class="utilities"><button class="utility" id="copyPage" type="button"><span class="uicon"><svg
+              viewBox="0 0 24 24">
+              <rect x="8" y="8" width="12" height="12" rx="2" />
+              <path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" />
+            </svg></span><span class="utext"><strong>复制发布页地址</strong><small>随时找回最新入口</small></span></button><button
+          class="utility" id="sharePage" type="button"><span class="uicon"><svg viewBox="0 0 24 24">
+              <path d="M12 16V3m-5 5 5-5 5 5M4 13v7h16v-7" />
+            </svg></span><span class="utext"><strong>分享 / 收藏</strong><small>发送给自己或好友</small></span></button><a
+          class="utility" id="overseas" target="_blank" rel="noopener noreferrer" hidden><span class="uicon"><svg
+              viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <ellipse cx="12" cy="12" rx="4" ry="9" />
+              <path d="M3 12h18" />
+            </svg></span><span class="utext"><strong>海外备用入口</strong><small id="overseasHost"></small></span></a><button
+          class="utility" id="email" type="button" hidden><span class="uicon"><svg viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg></span><span class="utext"><strong>复制联系邮箱</strong><small id="emailText"></small></span></button></div>
+    </section>
+    <div class="note"><svg viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 11v5m0-8h.01" />
+      </svg><span>如默认线路无法访问，请手动选择其他线路。建议收藏本页。</span></div>
+    <footer class="foot"><span id="copyright">© NEXUS</span><span>地址发布页</span></footer><noscript>
+      <p>请启用 JavaScript，以加载完整线路列表。</p>
+    </noscript>
+  </main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script>
+    /* 所有业务配置在这里修改。不要在静态页面中填写任何密钥。 */
+    window.RELEASE_CONFIG = {
+      brand: 'AI魅魔',
+      title: '官方地址发布页',
+      description: '收藏本页，随时找到最新可用入口。',
+      // 按配置顺序展示，第一条有效线路固定为默认入口。
+      sites: [
+        { name: '线路一', host: 'www.meimo.my', url: 'https://www.meimo.my/' },
+        { name: '线路二', host: 'www.meimo.my', url: 'https://www.meimo.my/' }
+      ],
+      permanentUrl: '', // 留空则使用当前页面 URL（去除查询参数和 hash）
+      overseasUrl: '', // 可选：海外入口
+      email: '' // 可选：联系邮箱；邮件自动回复需要自行配置邮件服务
+    };
+
+  </script>
+  <script>
+    'use strict';
+    (() => {
+      const $ = id => document.getElementById(id);
+      const cfg = window.RELEASE_CONFIG || {};
+      const text = (id, value) => { $(id).textContent = value; };
+      const url = value => { try { const u = new URL(value); return u.protocol === 'https:' && !u.username && !u.password ? u : null; } catch { return null; } };
+      const brand = String(cfg.brand || 'AI魅魔');
+      text('brand', brand); text('title', cfg.title || '官方地址发布页'); text('description', cfg.description || '收藏本页，随时找到最新可用入口。'); text('copyright', `© ${new Date().getFullYear()} ${brand}`); document.title = `${brand} · ${$('title').textContent}`;
+      const seen = new Set();
+      const sites = (Array.isArray(cfg.sites) ? cfg.sites : []).flatMap(s => {
+        if (!s || typeof s !== 'object') return [];
+        const u = url(s.url);
+        if (!u || seen.has(u.href)) return [];
+        seen.add(u.href);
+        return [{ name: String(s.name || u.hostname), host: String(s.host || u.hostname), url: u }];
+      });
+      const page = url(cfg.permanentUrl) || (() => { const u = new URL(location.href); u.search = ''; u.hash = ''; return u; })();
+      const overseas = url(cfg.overseasUrl); if (overseas) { $('overseas').href = overseas.href; text('overseasHost', overseas.hostname); $('overseas').hidden = false; }
+      const email = typeof cfg.email === 'string' ? cfg.email.trim() : ''; if (email) { text('emailText', email); $('email').hidden = false; }
+      let toastTimer; function toast(message) { text('toast', message); $('toast').hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => $('toast').hidden = true, 2800); }
+      async function copy(value) { try { if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(value); toast('已复制'); return; } } catch { } const area = document.createElement('textarea'); area.value = value; area.style.cssText = 'position:fixed;opacity:0;left:0;top:0'; document.body.append(area); area.select(); let ok = false; try { ok = document.execCommand('copy'); } catch { } area.remove(); if (ok) toast('已复制'); else window.prompt('请手动复制：', value); }
+      $('copyPage').addEventListener('click', () => copy(page.href)); $('email').addEventListener('click', () => copy(email)); $('sharePage').addEventListener('click', async () => { if (navigator.share && /^https?:$/.test(page.protocol)) { try { await navigator.share({ title: document.title, url: page.href }); return; } catch (e) { if (e.name === 'AbortError') return; } } await copy(page.href); });
+      const el = (tag, cls, value) => { const n = document.createElement(tag); if (cls) n.className = cls; if (value !== undefined) n.textContent = value; return n; };
+      function render() {
+        const primary = sites[0];
+        text('heroLabel', primary ? '默认线路' : '暂无线路');
+        text('heroHost', primary ? primary.host : '暂无入口');
+        text('heroMeta', primary ? '' : '');
+        const link = $('heroLink');
+        if (primary) { link.href = primary.url.href; link.removeAttribute('aria-disabled'); }
+        else { link.removeAttribute('href'); link.setAttribute('aria-disabled', 'true'); }
+        const fragment = document.createDocumentFragment();
+        sites.forEach((site, i) => {
+          const a = el('a', 'line' + (i === 0 ? ' best' : ''));
+          a.href = site.url.href;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.append(el('span', 'rank', String(i + 1)));
+          const info = el('div', 'line-text');
+          info.append(el('div', 'line-name', site.name), el('div', 'line-host', site.host));
+          a.append(info, el('span', 'status' + (i === 0 ? ' good' : ''), i === 0 ? '默认线路' : '备用线路'));
+          const arrow = el('span', '', '↗');
+          arrow.setAttribute('aria-hidden', 'true');
+          a.append(arrow);
+          fragment.append(a);
+        });
+        if (!sites.length) fragment.append(el('div', 'empty', '请添加 HTTPS 访问地址。'));
+        $('lines').replaceChildren(fragment);
+        text('summary', `共 ${sites.length} 条线路`);
+      }
+      render();
+    })();
+  </script>
+</body>
+
+</html>
